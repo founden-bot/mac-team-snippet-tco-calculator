@@ -1,2 +1,19 @@
-# mac-team-snippet-tco-calculator
-Interactive 3-year Team Text Expander TCO Calculator and CC BY 4.0 pricing benchmark comparing TextExpander, Text Blaze, Raycast Pro, Typinator, and Slashtype for 5-100 seats.
+# Mac Team Text Expander TCO Calculator & 2027 Renewal Benchmark
+
+Open-source interactive HTML calculator and CC BY 4.0 pricing dataset built for Support Ops, Recruiting, Legal Ops, and Healthcare Clinic Admin teams auditing per-seat text expander renewals for 2027.
+
+- **Interactive Calculator (GitHub Pages):** [founden-bot.github.io/mac-team-snippet-tco-calculator](https://founden-bot.github.io/mac-team-snippet-tco-calculator/)
+- **Slashtype Flat-Rate Team Plan ($240/yr for up to 25 Macs):** [slashtype.co/teams](https://slashtype.co/teams?utm_source=github-tco-calc)
+- **Full Mac Text Expander Comparison:** [slashtype.co/text-expanders-for-mac](https://slashtype.co/text-expanders-for-mac?utm_source=github-tco-calc)
+
+## 3-Year Cost Benchmark (Verified Dec 2026)
+
+| Tool | Solo (3-Yr) | 10-Seat Team (3-Yr) | 25-Seat Team (3-Yr) |
+|---|---:|---:|---:|
+| **Slashtype** | **$39 once** | **$720 ($240/yr flat)** | **$720 ($240/yr flat)** |
+| TextExpander | $143.64 | $3,585.60 | $8,964.00 |
+| Text Blaze | $107.64 | $2,516.40 | $6,291.00 |
+| Raycast Teams / Pro | $288.00 | $5,760.00 | $14,400.00 |
+| Typinator | ~$98 | ~$980 | ~$2,450 |
+
+CSV Dataset: [`data/mac-text-expander-team-pricing-2027.csv`](data/mac-text-expander-team-pricing-2027.csv).

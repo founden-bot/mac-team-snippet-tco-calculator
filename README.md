@@ -1,5 +1,6 @@
 # Mac Team Text Expander TCO Calculator & 2027 Renewal Benchmark
 
+> **Now Live on Setapp & Official Extensions (Dec 2026):** [Slashtype for Mac is live on Setapp](https://setapp.com/apps/slashtype) (full unlimited library included with Setapp), direct download ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co)), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
 Open-source interactive HTML calculator and CC BY 4.0 pricing dataset built for Support Ops, Recruiting, Legal Ops, and Healthcare Clinic Admin teams auditing per-seat text expander renewals for 2027.
 
 - **Interactive Calculator (GitHub Pages):** [founden-bot.github.io/mac-team-snippet-tco-calculator](https://founden-bot.github.io/mac-team-snippet-tco-calculator/)

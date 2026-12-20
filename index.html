@@ -6,14 +6,15 @@
 </head><body>
 <h1>2027 Mac Team Text Expander TCO Calculator</h1>
 <p>Compare 3-year software spend for Customer Support, Recruiting, RevOps, and Clinic Administration teams ahead of Jan 1 SaaS renewals.</p>
+<p>Annual US list prices checked 20 December 2026. TextExpander Pro is $60 per year for one person. Business is $120 per person per year. We compare one Mac per teammate, with prices held constant for three years. The solo comparison uses the $39 one-time purchase.</p>
 <div class="card">
   <label for="seats"><strong>Team seats (1 to 25 Macs): <span id="seatLabel">12</span></strong></label><br>
   <input id="seats" type="range" min="1" max="25" value="12" style="width:100%;margin:12px 0">
   <div class="grid">
-    <div class="stat"><div>TextExpander (3-Yr)</div><div class="num" id="teCost">$4,303</div></div>
+    <div class="stat"><div>TextExpander (3-Yr)</div><div class="num" id="teCost">$4,320</div></div>
     <div class="stat"><div>Raycast Teams (3-Yr)</div><div class="num" id="rcCost">$6,912</div></div>
     <div class="stat"><div>Slashtype (3-Yr)</div><div class="num" id="stCost">$720</div></div>
-    <div class="stat"><div>3-Yr Savings vs TE</div><div class="num" id="saveCost">$3,583</div></div>
+    <div class="stat"><div>3-Yr Savings vs TE</div><div class="num" id="saveCost">$3,600</div></div>
   </div>
 </div>
 <p><a class="cta" href="https://slashtype.co/teams?utm_source=ghpages-tco">Lock In $240/yr Flat Team Plan</a> <a class="cta" style="background:#1C1917" href="https://slashtype.co/pricing?utm_source=ghpages-tco">$39 Solo Lifetime</a></p>
@@ -22,7 +23,7 @@ const s=document.getElementById('seats');
 function calc(){
   const n=+s.value;
   document.getElementById('seatLabel').textContent=n;
-  const te = n===1 ? 143.64 : n*119.52*3;
+  const te = n===1 ? 60*3 : n*120*3;
   const rc = n===1 ? 288 : n*192*3;
   const st = n===1 ? 39 : 720;
   document.getElementById('teCost').textContent='$'+Math.round(te).toLocaleString();

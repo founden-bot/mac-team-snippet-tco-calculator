@@ -7,12 +7,14 @@ Open-source interactive HTML calculator and CC BY 4.0 pricing dataset built for 
 - **Slashtype Flat-Rate Team Plan ($240/yr for up to 25 Macs):** [slashtype.co/teams](https://slashtype.co/teams?utm_source=github-tco-calc)
 - **Full Mac Text Expander Comparison:** [slashtype.co/text-expanders-for-mac](https://slashtype.co/text-expanders-for-mac?utm_source=github-tco-calc)
 
-## 3-Year Cost Benchmark (Verified Dec 2026)
+## Three-year cost estimates
+
+Annual US list prices checked 20 December 2026. TextExpander Pro is $60 per year for one person. Business is $120 per person per year. We compare one Mac per teammate, with prices held constant for three years. The solo comparison uses the $39 one-time purchase.
 
 | Tool | Solo (3-Yr) | 10-Seat Team (3-Yr) | 25-Seat Team (3-Yr) |
 |---|---:|---:|---:|
 | **Slashtype** | **$39 once** | **$720 ($240/yr flat)** | **$720 ($240/yr flat)** |
-| TextExpander | $143.64 | $3,585.60 | $8,964.00 |
+| TextExpander | $180 | $3,600 | $9,000 |
 | Text Blaze | $107.64 | $2,516.40 | $6,291.00 |
 | Raycast Teams / Pro | $288.00 | $5,760.00 | $14,400.00 |
 | Typinator | ~$98 | ~$980 | ~$2,450 |
@@ -31,7 +33,7 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Browser Extension Overview**: https://slashtype.co/browser-extension?utm_source=github
 - **Free Zero-Login Snippet Converter (TextExpander, Raycast, Alfred, Espanso, aText, macOS .plist)**: https://slashtype.co/snippet-converter?utm_source=github
 
-## Install Slashtype for Mac (v0.3.4)
+## Install Slashtype for Mac
 - **Direct notarized `.dmg` (Apple Silicon + Intel):** https://slashtype.co/download/Slashtype.dmg
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Setapp:** https://go.setapp.com/stp1703?refAppID=2256

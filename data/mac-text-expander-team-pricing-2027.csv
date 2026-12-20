@@ -1,6 +1,6 @@
 app,pricing_model,solo_3yr_usd,team_10_seats_3yr_usd,team_25_seats_3yr_usd,native_swift_macos,cloud_sync
-Slashtype,One-time $39 Solo or $240/yr flat Team (25 Macs),39.00,720.00,720.00,Yes (620 KB notarized),Yes
-TextExpander,Per-seat subscription ($3.99 solo / $9.96 team/mo),143.64,3585.60,8964.00,Native+Web,Yes
+Slashtype,One-time $39 Solo or $240/yr flat Team (25 Macs),39.00,720.00,720.00,Yes (notarized),Yes
+TextExpander,Pro $60/yr or Business $120 per seat/yr,180.00,3600.00,9000.00,Native+Web,Yes
 Text Blaze,Per-seat subscription ($2.99 Pro / $6.99 Business/mo),107.64,2516.40,6291.00,Chrome Extension,Yes
 Raycast Pro,Per-seat subscription ($8/mo solo / $16/mo Teams),288.00,5760.00,14400.00,Yes,Yes (paid)
 Typinator,Per-seat license + annual upgrade maintenance,98.00,980.00,2450.00,Yes,Folder sync
